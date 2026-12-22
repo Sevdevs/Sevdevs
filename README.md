@@ -1,4 +1,4 @@
-<p align="center"><img src="wodan-header.svg" width="840" alt="Heinz Jäger, Cybersecurity Practitioner: penetration testing, digital forensics and incident response"></p>
+<p align="center"><img src="wodan-wing-header.svg" width="840" alt="Heinz Jäger, Cybersecurity Practitioner: penetration testing, digital forensics and incident response"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hjxger/"><img src="https://img.shields.io/badge/LinkedIn-hjxger-6D4AFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1B1924" alt="LinkedIn"></a>
@@ -23,7 +23,7 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| <img src="wodan.svg" width="16" alt=""> **[Wodan Platform](https://github.com/Sevdevs/Wodan)** | Local security workbench for Windows. Scope-gated penetration testing, digital forensics with chain of custody, evidence collection, a serial console for network gear and an encrypted vault, all behind one launcher on 127.0.0.1 | Python, FastAPI, Go, PostgreSQL, Redis, Docker |
+| <img src="wodan-wing.svg" width="16" alt=""> **[Wodan Platform](https://github.com/Sevdevs/Wodan)** | Local security workbench for Windows. Scope-gated penetration testing, digital forensics with chain of custody, evidence collection, a serial console for network gear and an encrypted vault, all behind one launcher on 127.0.0.1 | Python, FastAPI, Go, PostgreSQL, Redis, Docker |
 | 🔐 **[E2E Encrypted Messaging](https://github.com/Sevdevs/e2e-encrypted-messaging)** | Zero-knowledge chat app. Keys are made in the browser, the server only ever sees ciphertext. Argon2id passwords and optional TOTP MFA | FastAPI, PostgreSQL, React, Web Crypto API |
 | 📜 **[SOC Log Analyzer](https://github.com/Sevdevs/Windows-Log-Analyzer)** | CLI that parses Windows event logs and flags failed logon bursts, privilege use, log clearing, new services and Kerberos/NTLM activity across 30+ event IDs | Python, pytest |
 | 🚨 **[Incident Tracker](https://github.com/Sevdevs/SOC-Backend-Web-App)** | Web app for practising SOC triage: incident queue, severity, status, IOCs and investigation notes | Go, JavaScript |
