@@ -11,7 +11,7 @@ import urllib.request
 COLOURS = {"NONE": "#1b1924", "FIRST_QUARTILE": "#3d2c94", "SECOND_QUARTILE": "#5a32f0",
            "THIRD_QUARTILE": "#8a6bff", "FOURTH_QUARTILE": "#cbbfff"}
 STEP, SIZE, LEFT, TOP = 15, 11, 24, 52
-SECONDS = 22
+SECONDS = 14
 
 QUERY = """query($login: String!) { user(login: $login) { contributionsCollection {
   contributionCalendar { totalContributions weeks { contributionDays {
