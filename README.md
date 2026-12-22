@@ -1,4 +1,4 @@
-<p align="center"><img src="header.svg" width="840" alt="Heinz Jäger, Cybersecurity Practitioner: penetration testing, digital forensics and incident response"></p>
+<p align="center"><img src="wodan-header.svg" width="840" alt="Heinz Jäger, Cybersecurity Practitioner: penetration testing, digital forensics and incident response"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hjxger/"><img src="https://img.shields.io/badge/LinkedIn-hjxger-6D4AFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1B1924" alt="LinkedIn"></a>
