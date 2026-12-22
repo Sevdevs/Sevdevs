@@ -1,4 +1,4 @@
-"""Draw the last year of GitHub contributions in Wodan's colours, with one of
+"""Draw the last year of GitHub contributions in Corvard's colours, with one of
 Odin's ravens flying over and collecting them.
 
     GITHUB_TOKEN=... python scripts/raven.py Sevdevs dist/raven.svg
