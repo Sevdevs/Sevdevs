@@ -7,9 +7,7 @@
   <img src="https://img.shields.io/badge/CompTIA-A%2B-6D4AFF?style=for-the-badge&labelColor=1B1924" alt="CompTIA A+">
 </p>
 
----
-
-### About me
+<h3 align="center"><img src="headings/about.svg" width="840" alt="About me"></h3>
 
 - 🎓 Finishing the **Advanced Occupational Certificate: Cybersecurity Practitioner** at CTU Training Solutions with an 89% average
 - 🛡️ Hands-on experience from three work placements at **CoastIT**: authorised penetration testing, a real fraud investigation and building in-house security tooling
@@ -17,20 +15,16 @@
 - 🌱 Currently studying for **Microsoft SC-200** (Sentinel and Defender)
 - 💼 Open to junior cyber security analyst roles and internships
 
----
+<h3 align="center"><img src="headings/projects.svg" width="840" alt="Featured projects"></h3>
 
-### Featured projects
+<p align="center">
+  <a href="https://github.com/Sevdevs/Wodan"><img src="cards/wodan.svg" width="410" alt="Wodan Platform: local security workbench for Windows with scope-gated penetration testing, digital forensics, evidence collection, a serial console and an encrypted vault. Python, Go, FastAPI, Docker."></a>
+  <a href="https://github.com/Sevdevs/e2e-encrypted-messaging"><img src="cards/e2e.svg" width="410" alt="E2E Encrypted Messaging: zero-knowledge chat app where the server only ever sees ciphertext. FastAPI, React, Web Crypto API."></a>
+  <a href="https://github.com/Sevdevs/Windows-Log-Analyzer"><img src="cards/soc.svg" width="410" alt="SOC Log Analyzer: CLI that parses Windows event logs and flags suspicious activity across 30+ event IDs. Python, pytest."></a>
+  <a href="https://github.com/Sevdevs/SOC-Backend-Web-App"><img src="cards/inc.svg" width="410" alt="Incident Tracker: web app for practising SOC triage with an incident queue, severity, IOCs and notes. Go, JavaScript."></a>
+</p>
 
-| Project | What it does | Built with |
-|---|---|---|
-| <img src="wodan-wing.svg" width="16" alt=""> **[Wodan Platform](https://github.com/Sevdevs/Wodan)** | Local security workbench for Windows. Scope-gated penetration testing, digital forensics with chain of custody, evidence collection, a serial console for network gear and an encrypted vault, all behind one launcher on 127.0.0.1 | Python, FastAPI, Go, PostgreSQL, Redis, Docker |
-| 🔐 **[E2E Encrypted Messaging](https://github.com/Sevdevs/e2e-encrypted-messaging)** | Zero-knowledge chat app. Keys are made in the browser, the server only ever sees ciphertext. Argon2id passwords and optional TOTP MFA | FastAPI, PostgreSQL, React, Web Crypto API |
-| 📜 **[SOC Log Analyzer](https://github.com/Sevdevs/Windows-Log-Analyzer)** | CLI that parses Windows event logs and flags failed logon bursts, privilege use, log clearing, new services and Kerberos/NTLM activity across 30+ event IDs | Python, pytest |
-| 🚨 **[Incident Tracker](https://github.com/Sevdevs/SOC-Backend-Web-App)** | Web app for practising SOC triage: incident queue, severity, status, IOCs and investigation notes | Go, JavaScript |
-
----
-
-### Tools and tech
+<h3 align="center"><img src="headings/tools.svg" width="840" alt="Tools and tech"></h3>
 
 **Offensive security**<br>
 <img src="https://img.shields.io/badge/Nmap-2B2838?style=flat-square" alt="Nmap"> <img src="https://img.shields.io/badge/Metasploit-2B2838?style=flat-square&logo=metasploit&logoColor=B7A6FF" alt="Metasploit"> <img src="https://img.shields.io/badge/OWASP%20ZAP-2B2838?style=flat-square&logo=owasp&logoColor=B7A6FF" alt="OWASP ZAP"> <img src="https://img.shields.io/badge/Nuclei-2B2838?style=flat-square" alt="Nuclei">
@@ -44,6 +38,8 @@
 **Frameworks and law**<br>
 OWASP Top 10 · ISO/IEC 27001:2022 · NIST incident response · POPIA · Cybercrimes Act 19 of 2020
 
----
+<h3 align="center"><img src="headings/activity.svg" width="840" alt="Activity"></h3>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Sevdevs/Sevdevs/output/raven.svg" width="840" alt="My GitHub contributions over the last year, collected by a raven"></p>
 
 <p align="center"><i>All offensive tooling here is built for authorised testing only.</i></p>
