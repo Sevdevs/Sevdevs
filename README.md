@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hjxger/"><img src="https://img.shields.io/badge/LinkedIn-hjxger-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:hjxger@gmail.com"><img src="https://img.shields.io/badge/Email-hjxger%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:hjxger@proton.me"><img src="https://img.shields.io/badge/Email-hjxger%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/CompTIA-PenTest%2B-C8202F?style=for-the-badge" alt="CompTIA PenTest+">
   <img src="https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge" alt="CompTIA A+">
 </p>
