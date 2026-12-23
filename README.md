@@ -1,4 +1,4 @@
-<p align="center"><img src="corvard-wing-header.svg" width="840" alt="Heinz Jäger, Cybersecurity Practitioner: penetration testing, digital forensics and incident response"></p>
+<p align="center"><img src="elucetic-wing-header.svg" width="840" alt="Heinz Jäger, Cybersecurity Practitioner: penetration testing, digital forensics and incident response"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hjxger/"><img src="https://img.shields.io/badge/LinkedIn-hjxger-6D4AFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1B1924" alt="LinkedIn"></a>
@@ -11,14 +11,14 @@
 
 - 🎓 Finishing the **Advanced Occupational Certificate: Cybersecurity Practitioner** at CTU Training Solutions with an 89% average
 - 🛡️ Hands-on experience from three work placements at **CoastIT**: authorised penetration testing, a real fraud investigation and building in-house security tooling
-- 🔨 I like turning security knowledge into working tools. My main project is **Corvard**, a local security workbench for pentesting and forensics
+- 🔨 I like turning security knowledge into working tools. My main project is **Elucetic**, a local security workbench for pentesting and forensics
 - 🌱 Currently studying for **Microsoft SC-200** (Sentinel and Defender)
 - 💼 Open to junior cyber security analyst roles and internships
 
 <h3 align="center"><img src="headings/projects.svg" width="840" alt="Featured projects"></h3>
 
 <p align="center">
-  <a href="https://github.com/Sevdevs/Corvard"><img src="cards/corvard.svg" width="410" alt="Corvard Platform: local security workbench for Windows with scope-gated penetration testing, digital forensics, evidence collection, a serial console and an encrypted vault. Python, Go, FastAPI, Docker."></a>
+  <a href="https://github.com/Sevdevs/Elucetic"><img src="cards/elucetic.svg" width="410" alt="Elucetic Platform: local security workbench for Windows with scope-gated penetration testing, digital forensics, evidence collection, a serial console and an encrypted vault. Python, Go, FastAPI, Docker."></a>
   <a href="https://github.com/Sevdevs/e2e-encrypted-messaging"><img src="cards/e2e.svg" width="410" alt="E2E Encrypted Messaging: zero-knowledge chat app where the server only ever sees ciphertext. FastAPI, React, Web Crypto API."></a>
   <a href="https://github.com/Sevdevs/Windows-Log-Analyzer"><img src="cards/soc.svg" width="410" alt="SOC Log Analyzer: CLI that parses Windows event logs and flags suspicious activity across 30+ event IDs. Python, pytest."></a>
   <a href="https://github.com/Sevdevs/SOC-Backend-Web-App"><img src="cards/inc.svg" width="410" alt="Incident Tracker: web app for practising SOC triage with an incident queue, severity, IOCs and notes. Go, JavaScript."></a>
