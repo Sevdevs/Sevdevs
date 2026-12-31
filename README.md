@@ -25,6 +25,10 @@
   <a href="https://github.com/Sevdevs/SOC-Backend-Web-App"><img src="img/4.svg" width="410" alt="Incident Tracker: Practise SOC triage: a queue with severity, owners, IOCs and notes. No framework. Built with Go, JavaScript."></a>
 </p>
 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="img/h-c.svg"><img src="img/h-c-light.svg" width="440" alt="Commits"></picture></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Sevdevs/Sevdevs/output/commits.svg" width="840" alt="My GitHub contributions over the last year, drawn as stars joined by a line"></p>
+
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="img/h-t.svg"><img src="img/h-t-light.svg" width="440" alt="Tools"></picture></p>
 
 **Investigate**<br>
